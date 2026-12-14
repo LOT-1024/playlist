@@ -5,49 +5,57 @@
 #====================================================================
 
 #EXTINF:-1 tvg-id="TransTV" tvg-logo="https://www.transtv.co.id/layout/new/src/images/logo/logowhite.png" group-title="TV Nasional",TransTV
-https://video.detik.com/transtv/smil:transtv.smil/playlist.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/
+https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100_sleng.m3u8
 
 #EXTINF:-1 tvg-id="Trans7" tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/7/79/Trans_7_2013.svg/200px-Trans_7_2013.svg.png" group-title="TV Nasional",Trans7
-https://video.detik.com/trans7/smil:trans7.smil/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/
+https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
 
 #EXTINF:-1 tvg-id="RCTI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/RCTI_logo_2015.svg/500px-RCTI_logo_2015.svg.png" group-title="TV Nasional",RCTI
-https://cdnbal1.indihometv.com/atm/DASH/rcti/rcti-avc1_2500000=7-3277707030000000.mpd
+https://astatv.karaa.web.id/api/s/6.m3u8
 
 #EXTINF:-1 tvg-id="MNCTV.id@SD" tvg-logo="https://ui-avatars.com/api/?name=MNC&background=4ECDC4&color=fff&size=100&bold=true" group-title="TV Nasional",MNCTV
-https://cdnbal1.indihometv.com/atm/DASH/mnctv/mnctv-avc1_2500000=7-3277707030000000.mpd
+https://astatv.karaa.web.id/api/s/9.m3u8
 
 #EXTINF:-1 tvg-id="GTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/GTV_%282017%29.svg/1920px-GTV_%282017%29.svg.png" group-title="TV Nasional",GTV
-https://cdnbal1.indihometv.com/atm/DASH/globaltv/globaltv-avc1_2500000=7-3277707030000000.mpd
+https://astatv.karaa.web.id/api/s/10.m3u8
 
 #EXTINF:-1 tvg-id="RTV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/rtv.png" group-title="TV Nasional",RTV
 https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8
 
 #EXTINF:-1 tvg-id="Indosiar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/330px-Indosiar_2015.svg.png" group-title="TV Nasional",Indosiar
-http://op-group1-swiftservehd-1.dens.tv/h/h235/02.m3u8
+https://astatv.karaa.web.id/api/s/1053.m3u8
 
 #EXTINF:-1 tvg-id="SCTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/SCTV_Logo.svg/330px-SCTV_Logo.svg.png" group-title="TV Nasional",SCTV
-http://op-group1-swiftservehd-1.dens.tv/h/h217/02.m3u8
+https://astatv.karaa.web.id/api/s/871.m3u8
 
 #EXTINF:-1 tvg-id="ANTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Antv_logo.svg/330px-Antv_logo.svg.png" group-title="TV Nasional",ANTV
 https://wahyu1ptv.pages.dev/AnTV-HD.m3u8
 
 #EXTINF:-1 tvg-id="tvOne" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/200px-TvOne_2023.svg.png" group-title="TV Nasional",tvOne
-https://cdnbal1.indihometv.com/atm/DASH/tvone/tvone-avc1_2500000=7-3277707030000000.mpd
+https://astatv.karaa.web.id/api/s/12.m3u8
 
 #EXTINF:-1 tvg-id="MetroTV" tvg-logo="https://www.mncvision.id/userfiles/image/channel/metro_tv.png" group-title="TV Nasional",Metro TV
 https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8
 
 #EXTINF:-1 tvg-id="iNews.id@SD" tvg-logo="https://ui-avatars.com/api/?name=INE&background=4ECDC4&color=fff&size=100&bold=true" group-title="TV Nasional",iNews
-https://cdnbal1.indihometv.com/atm/DASH/inews/inews-avc1_2500000=7-3277707030000000.mpd
+https://astatv.karaa.web.id/api/s/5106.m3u8
 
 #EXTINF:-1 tvg-id="KompasTV" tvg-logo="https://media.kompas.tv/webassets/assets_v1/365x100web.png" group-title="TV Nasional",Kompas TV
-https://cdnbal1.indihometv.com/atm/DASH/KOMPAS_TV/KOMPAS_TV-avc1_2500000=7-3277707030000000.mpd
+https://astatv.karaa.web.id/api/s/18.m3u8
 
 #EXTINF:-1 tvg-id="CNNIndonesia" tvg-logo="https://cdn.cnnindonesia.com/cnnid/images/logo_cnn_fav.png?v=10.15.2" group-title="TV Nasional",CNN Indonesia
-http://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/
+https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="CNBCIndonesia" tvg-logo="https://upload.wikimedia.org/wikipedia/id/3/35/CNBC_Indonesia.png" group-title="TV Nasional",CNBC Indonesia
-https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/chunklist.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.detik.com/
+https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
 
 #EXTINF:-1 tvg-id="IDXChannel.id@SD" tvg-logo="https://ui-avatars.com/api/?name=IDX&background=FFEAA7&color=fff&size=100&bold=true" group-title="TV Nasional",IDX Channel
 https://cdn10jtedge.indihometv.com/atm/DASH/idx/manifest.mpd
@@ -59,7 +67,7 @@ https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI-avc1_1500000=10003-mp4a_960
 https://hgmtv.com:19360/garudatvlivestreaming/720p.m3u8
 
 #EXTINF:-1 tvg-id="MDTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/MDTV_logo.svg/200px-MDTV_logo.svg.png" group-title="TV Nasional",MDTV
-http://op-group1-swiftservesd-1.dens.tv/h/h06/index.m3u8
+https://astatv.karaa.web.id/api/s/2831.m3u8
 
 #EXTINF:-1 tvg-id="MOJI" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/moji.png" group-title="TV Nasional",MOJI
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8
@@ -238,7 +246,7 @@ https://op-group1-swiftservehd-1.dens.tv/h/h23/01.m3u8
 #EXTINF:-1 tvg-id="KIX" tvg-logo="https://i.ibb.co/Hf88xf0N/KIX-logo-svg.png" group-title="Asia",KIX
 https://liveh34.vtvprime.vn/hls/KIX/04.m3u8
 
-#EXTINF:-1 tvg-id="DragonTVInternational.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/dongfang.jpg" group-title="Asia",Dragon TV International (480p) 
+#EXTINF:-1 tvg-id="DragonTVInternational.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/dongfang.jpg" group-title="Asia",Dragon TV International (480p)
 https://op-group1-swiftservesd-1.dens.tv/s/s29/index.m3u8
 
 #====================================================================
@@ -286,9 +294,6 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=547
 #====================================================================
 # ANIME
 #====================================================================
-
-#EXTINF:-1 tvg-id="AnimeVision" tvg-logo="https://i.imgur.com/EJ76b65.png" group-title="Anime",Anime Vision
-https://d1ujfw1zyymzyd.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-a6fukwkbxmex8/live/fast-channel-animevision-64527ec0/fast-channel-animevision-64527ec0.m3u8
 
 #EXTINF:-1 tvg-id="JapanimTV.be@SD" tvg-logo="https://ui-avatars.com/api/?name=ATV&background=4ECDC4&color=fff&size=100&bold=true" group-title="Anime",Japanim TV (1080p)
 https://foxkidstv.be:3369/stream/play.m3u8
